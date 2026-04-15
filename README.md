@@ -78,12 +78,21 @@ flowchart LR
 
 ## Android Studio setup
 
-1. Open `privacy-keyboard-fl` in Android Studio.
+Prerequisites:
+
+- Android Studio with embedded JDK 17 (or newer).
+- Android SDK Platform 34 installed.
+- If building from terminal, use Java 17+ (Java 8 will fail Gradle plugin resolution).
+
+1. Clone and open `privacy-keyboard-fl` in Android Studio.
 2. Let Gradle sync complete.
 3. Build and run on an Android device/emulator.
 4. In app dashboard:
    - tap **Open keyboard settings** and enable **Private Keyboard FL**,
    - tap **Choose keyboard** and switch to it.
+
+You can run the keyboard app without backend for local typing/suggestions.
+Backend is only required for federated sync endpoints.
 
 ## Backend setup
 
