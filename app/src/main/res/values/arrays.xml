@@ -1,0 +1,12 @@
+<resources>
+    <string-array name="keyboard_theme_entries">
+        <item>Ocean</item>
+        <item>Sunset</item>
+        <item>Mint</item>
+    </string-array>
+
+    <string-array name="aggregation_protocol_entries">
+        <item>Stream FedAvg (fast)</item>
+        <item>Secure Batch v1 (k-anonymized)</item>
+    </string-array>
+</resources>

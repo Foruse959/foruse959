@@ -1,0 +1,5 @@
+<resources>
+    <color name="surface">#FFF8FAFD</color>
+    <color name="on_surface">#FF101828</color>
+    <color name="on_surface_variant">#FF475467</color>
+</resources>

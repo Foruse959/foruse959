@@ -1,0 +1,17 @@
+.gradle/
+/.gradle-bootstrap/
+/local.properties
+/.idea/
+.DS_Store
+/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+app/build/
+backend/state/
+backend/.venv/
+backend/activate/
+backend/ps1/
+backend/__pycache__/
+**/__pycache__/
+*.pyc
